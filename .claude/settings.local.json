@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(New-Item -ItemType Directory -Force -Path \"C:\\\\Users\\\\eriko\\\\OneDrive\\\\Documents\\\\ClaudeCode作業用\\\\claudecode-lp\\\\.claude\")",
+      "Bash(Out-Null)",
+      "Bash(Write-Output \"done\")",
+      "Bash(npx tsc *)"
+    ]
+  }
+}
